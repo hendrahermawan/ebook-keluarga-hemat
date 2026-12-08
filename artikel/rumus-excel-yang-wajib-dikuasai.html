@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rumus Excel yang Wajib Dikuasai untuk Kerja Kantoran (Beserta Contohnya)</title>
+<meta name="description" content="Rumus Excel yang wajib dikuasai untuk kerja kantoran: SUM, IF, COUNTIF, SUMIF, VLOOKUP, INDEX-MATCH, fungsi teks dan tanggal — lengkap contoh rumus siap ketik.">
+<!-- GANTI domain placeholder di bawah ini dengan domain asli Anda -->
+<link rel="canonical" href="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/rumus-excel-yang-wajib-dikuasai.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Rumus Excel yang Wajib Dikuasai untuk Kerja Kantoran">
+<meta property="og:description" content="Bukan 100 rumus: segelintir rumus inti yang menyelesaikan absensi, stok, dan laporan penjualan, dengan contoh siap ketik.">
+<meta property="og:url" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/rumus-excel-yang-wajib-dikuasai.html">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Rumus Excel yang Wajib Dikuasai untuk Kerja Kantoran (Beserta Contohnya)",
+  "description": "Rumus Excel yang wajib dikuasai untuk kerja kantoran: SUM, IF, COUNTIF, SUMIF, VLOOKUP, INDEX-MATCH, fungsi teks dan tanggal, lengkap contoh rumus siap ketik.",
+  "inLanguage": "id-ID",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebook Keluarga Hemat"
+  },
+  "mainEntityOfPage": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/rumus-excel-yang-wajib-dikuasai.html",
+  "image": [
+    "https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg"
+  ],
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://hendrahermawan.github.io/ebook-keluarga-hemat/"},{"@type":"ListItem","position":2,"name":"Rumus Excel yang Wajib Dikuasai","item":"https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/rumus-excel-yang-wajib-dikuasai.html"}]}
+</script>
+</head>
+<body>
+<header class="situs">
+  <div class="wrap-lebar nav">
+    <a class="logo" href="../index.html">📊 Excel Kerja Beneran</a>
+    <a class="tautan" href="../produk/excel-kantoran.html">Ebook</a>
+    <a class="tautan" href="cara-membuat-pivot-table-excel.html">Pivot Table</a>
+  </div>
+</header>
+
+<main class="wrap artikel">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a> › Rumus Excel yang Wajib Dikuasai</nav>
+  <h1>Rumus Excel yang Wajib Dikuasai untuk Kerja Kantoran</h1>
+  <p class="meta-artikel">Segelintir rumus inti + contoh siap ketik · Untuk admin, staf, dan usaha kecil</p>
+
+  <p>Excel punya ratusan fungsi, tetapi pekerjaan kantor sehari-hari — absensi, stok, laporan penjualan, rekap pengeluaran — hampir seluruhnya diselesaikan oleh segelintir rumus inti. Menguasai rumus-rumus di artikel ini jauh lebih berguna daripada menghafal daftar seratus rumus yang tidak pernah dipakai. Setiap rumus ditulis apa adanya, siap Anda ketik dan sesuaikan.</p>
+  <div class="catatan"><strong>Catatan pemisah:</strong> rumus di sini memakai koma sebagai pemisah argumen. Bila Excel Anda memakai pengaturan wilayah Indonesia, pemisahnya titik koma — ganti koma menjadi titik koma, rumusnya sama persis. Contoh: =SUM(A1;A2) sama dengan =SUM(A1,A2).</div>
+
+  <h2>1. SUM, AVERAGE, COUNT, MAX, MIN — Hitungan Dasar</h2>
+  <ul class="rapi">
+    <li><strong>=SUM(D2:D100)</strong> — total satu kolom. Cara tercepat: kursor di sel kosong di bawah data, tekan Alt+=.</li>
+    <li><strong>=AVERAGE(D2:D100)</strong> — rata-rata.</li>
+    <li><strong>=COUNT(D2:D100)</strong> — menghitung sel berisi angka; <strong>=COUNTA(A2:A100)</strong> menghitung semua sel terisi termasuk teks, misalnya jumlah karyawan dari daftar nama.</li>
+    <li><strong>=MAX(D2:D100)</strong> dan <strong>=MIN(D2:D100)</strong> — nilai terbesar dan terkecil.</li>
+    <li><strong>=ROUND(B2,0)</strong> — membulatkan ke rupiah penuh.</li>
+  </ul>
+  <p>Syarat mutlaknya: angka harus diketik sebagai angka murni (50000), bukan teks "Rp50.000". Tampilan Rp dan pemisah ribuan urusan format sel (Ctrl+1), bukan ketikan. Angka yang terbaca sebagai teks adalah penyebab nomor satu rumus terasa "tidak bekerja".</p>
+
+  <h2>2. Persen: Diskon dan PPN</h2>
+  <ul class="rapi">
+    <li>Harga setelah diskon 10%: <strong>=Harga*(1-10%)</strong></li>
+    <li>Harga termasuk PPN 11%: <strong>=HargaDasar*1.11</strong></li>
+    <li>Mengeluarkan PPN dari harga total: <strong>=HargaTotal/1.11</strong> — bukan mengurangi 11%, hasilnya berbeda dan salah.</li>
+    <li>Persentase perubahan: <strong>=(Baru-Lama)/Lama</strong>, lalu format persen.</li>
+  </ul>
+
+  <h2>3. IF — Membuat Excel Mengambil Keputusan</h2>
+  <p>Bentuknya <strong>=IF(kondisi, nilai_jika_benar, nilai_jika_salah)</strong>. Contoh status stok: <strong>=IF(B2&lt;10,"Pesan lagi","Aman")</strong>. Untuk kategori bertahap, sarangkan IF di dalam IF, cek syarat tertinggi dulu:</p>
+  <p><strong>=IF(B2&gt;=90,"Sangat Baik",IF(B2&gt;=75,"Baik",IF(B2&gt;=60,"Cukup","Perlu Perbaikan")))</strong></p>
+  <p>Gabungkan syarat dengan AND (semua harus terpenuhi) dan OR (cukup salah satu): <strong>=IF(AND(B2&gt;=10000000,C2=0),"Bonus","Tidak")</strong>. Dan bungkus rumus yang bisa error dengan IFERROR agar laporan bersih: <strong>=IFERROR(B2/C2,0)</strong>.</p>
+
+  <h2>4. COUNTIF dan SUMIF — Rekap Bersyarat</h2>
+  <p>Pertanyaan kantor paling sering berbentuk "berapa total penjualan cabang Bandung?" Jawabannya:</p>
+  <ul class="rapi">
+    <li><strong>=COUNTIF(B2:B100,"Bandung")</strong> — jumlah transaksi cabang Bandung.</li>
+    <li><strong>=SUMIF(B2:B100,"Bandung",D2:D100)</strong> — total nilai penjualannya.</li>
+    <li><strong>=COUNTIF(D2:D100,"&gt;1000000")</strong> — transaksi di atas sejuta. Syarat perbandingan ditulis dalam tanda kutip.</li>
+  </ul>
+  <p>Untuk banyak syarat sekaligus, pakai keluarga -S: <strong>=SUMIFS(D2:D100,B2:B100,"Bandung",C2:C100,"Januari")</strong>. Perhatikan, pada SUMIFS rentang yang dijumlah ditulis pertama — kebalikan SUMIF. Pola rekap paling berguna: daftar kategori di satu kolom, SUMIF/COUNTIF di kolom sebelahnya menunjuk kategori itu, lalu salin ke bawah. Rekap per cabang, per produk, per sales selesai dalam semenit. Untuk rekap yang kategorinya berubah-ubah, <a href="cara-membuat-pivot-table-excel.html">pivot table</a> bahkan lebih cepat.</p>
+
+  <h2>5. VLOOKUP dan INDEX-MATCH — Mencari Data dari Tabel Induk</h2>
+  <p>Dari kode barang cari harganya, dari NIK cari nama karyawan — jangan ketik ulang, tarik dengan rumus:</p>
+  <p><strong>=VLOOKUP(A2,Data!A:B,2,FALSE)</strong></p>
+  <p>FALSE berarti pencarian persis dan wajib untuk kode/NIK/nama. Kolom yang dicari harus paling kiri dari rentang tabel. Alternatif yang lebih tahan banting dan bisa mencari ke kiri adalah INDEX-MATCH:</p>
+  <p><strong>=INDEX(Data!B:B,MATCH(A2,Data!A:A,0))</strong></p>
+  <p>Di Microsoft 365 ada XLOOKUP yang lebih ringkas: <strong>=XLOOKUP(A2,Data!A:A,Data!B:B,"Tidak ditemukan")</strong>. Kalau hasil pencarian #N/A padahal data "jelas ada", periksa tiga tersangka utama: spasi tersembunyi di akhir kode, kode tersimpan sebagai teks di satu tempat dan angka di tempat lain, atau rentang tabel kurang luas. Bungkus dengan IFERROR untuk tampilan laporan yang bersih.</p>
+
+  <h2>6. Fungsi Teks untuk Merapikan Data</h2>
+  <ul class="rapi">
+    <li><strong>=LEFT(A2,3)</strong>, <strong>=RIGHT(A2,3)</strong>, <strong>=MID(A2,5,4)</strong> — memotong kode, misalnya mengambil tahun dari "BRG-2026-017".</li>
+    <li><strong>=PROPER(TRIM(A2))</strong> — merapikan nama: buang spasi berlebih, kapital tiap kata.</li>
+    <li><strong>=A2&amp;" - "&amp;B2</strong> — menggabungkan teks; <strong>=TEXTJOIN(", ",TRUE,A2:C2)</strong> untuk menggabung banyak kolom.</li>
+  </ul>
+
+  <h2>7. Fungsi Tanggal untuk Umur dan Jatuh Tempo</h2>
+  <ul class="rapi">
+    <li><strong>=TODAY()</strong> — tanggal hari ini; <strong>=A2+30</strong> — jatuh tempo 30 hari setelah invoice di A2.</li>
+    <li><strong>=DATEDIF(A2,TODAY(),"Y")</strong> — umur/masa kerja dalam tahun penuh dari tanggal di A2.</li>
+    <li><strong>=NETWORKDAYS(A2,B2)</strong> — jumlah hari kerja Senin–Jumat antara dua tanggal.</li>
+    <li><strong>=EOMONTH(A2,0)</strong> — tanggal akhir bulan.</li>
+  </ul>
+  <p>Syaratnya sama seperti angka: tanggal harus tanggal sungguhan yang dikenali Excel (rata kanan), bukan teks. Gabungkan jatuh tempo dengan IF dan conditional formatting, dan laporan piutang Anda menyorot sendiri baris yang lewat tempo.</p>
+
+  <h2>Dua Kebiasaan yang Membuat Semua Rumus Bekerja</h2>
+  <p>Pertama, pisahkan data induk, transaksi, dan laporan ke sheet berbeda: daftar barang dan harga di satu sheet, catatan transaksi di sheet lain, rekap di sheet laporan yang menarik semuanya dengan rumus. Data dimasukkan sekali di satu tempat, sehingga harga berubah cukup diubah sekali dan semua laporan mengikuti. Kedua, gunakan validasi daftar (Data → Data Validation → List) untuk kolom pilihan seperti status absensi atau cabang, supaya tidak ada lagi penulisan "Bandung", "bandung", dan "Bandung " yang membuat COUNTIF dan SUMIF meleset. Dua kebiasaan struktur ini, ditambah rumus-rumus di atas, adalah perbedaan paling nyata antara file Excel sekadar ketikan dan file Excel yang benar-benar menjadi sistem kerja.</p>
+
+  <h2>Urutan Belajar yang Masuk Akal</h2>
+  <p>Kuasai berurutan: dasar sel dan format dulu, lalu SUM dan kawan-kawan, IF, COUNTIF/SUMIF, pencarian data, teks dan tanggal, baru pivot table dan cetak rapi. Setiap rumus langsung terapkan ke file kerja asli Anda minggu itu juga — satu rumus yang dipakai sungguhan lebih melekat daripada sepuluh yang hanya dibaca.</p>
+
+  <div class="cta">
+    <h2>Mau Semua Rumus Ini dengan Kasus Kantor Lengkap?</h2>
+    <p>Ebook <strong>Excel Buat Kerja Beneran</strong> mengajarkan rumus-rumus di atas langkah demi langkah dengan kasus rekap absensi, kartu stok, dan laporan penjualan — plus pivot table, cetak rapi, latihan + kunci jawaban, dan lembar contekan 30 rumus. Sekali bayar Rp20.000.</p>
+    <a class="btn-beli btn-kecil" href="../produk/excel-kantoran.html">Lihat Ebooknya</a>
+  </div>
+</main>
+
+<footer class="situs">
+  <div class="wrap">
+    <h2>Artikel &amp; Produk Lainnya</h2>
+    <ul>
+      <li><a href="cara-membuat-pivot-table-excel.html">Cara Membuat Pivot Table Excel: Rekap Data dalam Semenit</a></li>
+      <li><a href="../produk/excel-kantoran.html">Ebook Excel Buat Kerja Beneran — Rp20.000</a></li>
+      <li><a href="../produk/bahasa-inggris-pemula.html">Ebook Ngomong Dulu, Grammar Belakangan — Rp20.000</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

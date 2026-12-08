@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cara Membuat Pivot Table Excel: Rekap Ribuan Baris dalam Semenit</title>
+<meta name="description" content="Cara membuat pivot table Excel langkah demi langkah: syarat data, menyusun Rows/Columns/Values, persen dari total, rekap per bulan, refresh, dan kesalahan umum.">
+<!-- GANTI domain placeholder di bawah ini dengan domain asli Anda -->
+<link rel="canonical" href="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-pivot-table-excel.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Cara Membuat Pivot Table Excel: Rekap Ribuan Baris dalam Semenit">
+<meta property="og:description" content="Panduan pivot table untuk pemula kantoran: dari data transaksi mentah menjadi rekap per cabang, produk, dan bulan tanpa rumus.">
+<meta property="og:url" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-pivot-table-excel.html">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Cara Membuat Pivot Table Excel: Rekap Ribuan Baris dalam Semenit",
+  "description": "Cara membuat pivot table Excel langkah demi langkah: syarat data, menyusun Rows/Columns/Values, persen dari total, rekap per bulan, refresh, dan kesalahan umum.",
+  "inLanguage": "id-ID",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebook Keluarga Hemat"
+  },
+  "mainEntityOfPage": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-pivot-table-excel.html",
+  "image": [
+    "https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg"
+  ],
+  "datePublished": "2026-12-08",
+  "dateModified": "2026-12-08"
+}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Beranda","item":"https://hendrahermawan.github.io/ebook-keluarga-hemat/"},{"@type":"ListItem","position":2,"name":"Cara Membuat Pivot Table Excel","item":"https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-pivot-table-excel.html"}]}
+</script>
+</head>
+<body>
+<header class="situs">
+  <div class="wrap-lebar nav">
+    <a class="logo" href="../index.html">📊 Excel Kerja Beneran</a>
+    <a class="tautan" href="../produk/excel-kantoran.html">Ebook</a>
+    <a class="tautan" href="rumus-excel-yang-wajib-dikuasai.html">Rumus Wajib</a>
+  </div>
+</header>
+
+<main class="wrap artikel">
+  <nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a> › Cara Membuat Pivot Table Excel</nav>
+  <h1>Cara Membuat Pivot Table Excel: Rekap Ribuan Baris dalam Semenit</h1>
+  <p class="meta-artikel">Tanpa rumus · Untuk laporan penjualan, absensi, dan stok</p>
+
+  <p>Pivot table adalah fitur Excel yang paling sering membuat orang berkata "ternyata bisa begitu". Dari data transaksi mentah ribuan baris, pivot merekap total penjualan per cabang, per produk, per sales, atau per bulan — tanpa menulis satu rumus pun, dan susunannya bisa diubah-ubah hanya dengan seret-lepas. Artikel ini memandu Anda membuat pivot pertama sampai rapi dan siap dilaporkan.</p>
+
+  <h2>Langkah 0: Rapikan Data Sumber Dulu</h2>
+  <p>Sembilan puluh persen pivot yang terasa "error" sebenarnya datanya yang belum rapi. Syarat data yang bisa dipivot:</p>
+  <ul class="rapi">
+    <li>Judul kolom di baris pertama, satu baris satu transaksi.</li>
+    <li>Tidak ada sel gabungan (merge) dan tidak ada baris/kolom kosong di tengah data.</li>
+    <li>Kolom angka berisi angka sungguhan, bukan teks seperti "Rp50.000".</li>
+    <li>Kolom tanggal berisi tanggal sungguhan yang dikenali Excel, bukan teks.</li>
+    <li>Penulisan kategori konsisten: "Bandung", "bandung", dan "Bandung " (dengan spasi) akan dianggap tiga kategori berbeda.</li>
+  </ul>
+  <p>Trik yang sangat membantu: ubah data menjadi Table resmi dengan Ctrl+T sebelum membuat pivot. Rentang Table meluas sendiri saat data bertambah, sehingga pivot tinggal di-refresh dan baris baru otomatis termasuk.</p>
+
+  <h2>Langkah 1–3: Membuat Pivot</h2>
+  <ol class="rapi">
+    <li>Klik sel mana pun di dalam data Anda.</li>
+    <li>Pilih menu <strong>Insert → PivotTable</strong>, pilih <strong>New Worksheet</strong>, klik OK.</li>
+    <li>Panel <strong>PivotTable Fields</strong> muncul di kanan: daftar kolom data Anda di atas, dan empat area di bawah — Filters, Columns, Rows, Values.</li>
+  </ol>
+
+  <h2>Langkah 4: Menyusun Rekap dengan Seret-Lepas</h2>
+  <p>Misalkan data Anda kolomnya Tanggal, Cabang, Produk, Sales, dan Nilai Penjualan. Rekap total per cabang dibuat begini:</p>
+  <ol class="rapi">
+    <li>Seret <strong>Cabang</strong> ke area <strong>Rows</strong>. Nama-nama cabang muncul sebagai baris.</li>
+    <li>Seret <strong>Nilai Penjualan</strong> ke area <strong>Values</strong>. Excel otomatis menjumlahnya per cabang (Sum of Nilai Penjualan).</li>
+    <li>Ingin melihat rincian per produk sekaligus? Seret <strong>Produk</strong> ke area <strong>Columns</strong> — jadilah matriks cabang × produk. Atau seret Produk ke Rows di bawah Cabang untuk rincian bertingkat.</li>
+    <li>Ingin menyaring seluruh laporan, misalnya hanya satu sales? Seret <strong>Sales</strong> ke area <strong>Filters</strong>.</li>
+  </ol>
+  <p>Selesai. Rekap yang tadinya butuh puluhan rumus SUMIF kini jadi dalam semenit, dan mengganti sudut pandang — per produk saja, per sales saja — tinggal menyeret ulang field-nya. Untuk rekap berkategori tetap yang masuk format laporan baku, <a href="rumus-excel-yang-wajib-dikuasai.html">COUNTIF dan SUMIF</a> tetap berguna; pivot unggul untuk eksplorasi dan kategori yang berubah-ubah.</p>
+
+  <h2>Mengatur Nilai: Jumlah, Hitung, Rata-rata, Persen</h2>
+  <p>Klik panah pada field di area Values, pilih <strong>Value Field Settings</strong>. Di sana Anda bisa mengganti cara hitung: Sum (total), Count (banyak transaksi), Average (rata-rata), Max/Min. Ini menjawab pertanyaan berbeda dari data yang sama: bukan hanya "berapa total penjualan tiap cabang", tetapi juga "berapa kali transaksi" dan "berapa rata-rata per transaksi".</p>
+  <p>Di tab <strong>Show Values As</strong> ada pilihan <strong>% of Grand Total</strong> untuk melihat kontribusi tiap cabang terhadap penjualan perusahaan, dan % of Row/Column Total untuk komposisi di dalam baris/kolom. Untuk format angka, klik kanan angka pivot → Number Format, atur pemisah ribuan sekali untuk semua angka; memformat sel pivot satu per satu akan hilang saat pivot diperbarui.</p>
+
+  <h2>Rekap per Bulan dari Kolom Tanggal</h2>
+  <p>Seret kolom <strong>Tanggal</strong> ke Rows. Excel versi baru biasanya otomatis mengelompokkan menjadi tahun–kuartal–bulan. Bila tanggal tampil satu per satu, klik kanan salah satu tanggal pada pivot → <strong>Group</strong> → pilih <strong>Months</strong> (tambahkan Years bila data lintas tahun). Rekap penjualan per bulan pun jadi tanpa kolom bantu dan tanpa rumus tanggal. Pengelompokan yang sama bisa dipakai untuk rentang angka, misalnya mengelompokkan nilai transaksi per kelipatan sejuta.</p>
+
+  <h2>Memperbarui Pivot dan Menjaganya Tetap Benar</h2>
+  <ul class="rapi">
+    <li><strong>Refresh wajib.</strong> Pivot tidak memperbarui diri saat data sumber berubah. Klik kanan pivot → Refresh, atau Data → Refresh All, setiap selesai menambah data.</li>
+    <li><strong>Sumber Table lebih aman.</strong> Bila sumbernya rentang biasa dan data bertambah melebihi rentang awal, baris baru tidak ikut terhitung. Ubah lewat PivotTable Analyze → Change Data Source, atau sejak awal pakai Table (Ctrl+T).</li>
+    <li><strong>Jangan mengetik di dalam area pivot.</strong> Ketikan manual akan tertimpa saat Refresh dan membuat angka tidak bisa dilacak.</li>
+    <li><strong>Untuk laporan resmi,</strong> salin pivot lalu tempel sebagai nilai (Paste Special → Values) di sheet laporan. Angka menjadi tetap, format bebas dirapikan, dan penerima tidak mengubahnya tanpa sengaja.</li>
+    <li><strong>Slicer untuk atasan.</strong> PivotTable Analyze → Insert Slicer menambahkan tombol saring visual; klik nama cabang, pivot dan grafiknya mengikuti. Sangat membantu presentasi.</li>
+  </ul>
+
+  <h2>Kesalahan Umum dan Cara Memperbaikinya</h2>
+  <ul class="rapi">
+    <li><strong>Kategori yang sama muncul dua kali</strong> — penulisan tidak konsisten atau ada spasi tersembunyi. Rapikan data sumber (TRIM, samakan ejaan), lalu Refresh.</li>
+    <li><strong>Nilai tampil sebagai Count, bukan Sum</strong> — kolom angka mengandung teks/kosong sehingga Excel menghitung, bukan menjumlah. Bersihkan kolomnya menjadi angka murni, buat ulang pivot.</li>
+    <li><strong>Total tidak berubah setelah data ditambah</strong> — lupa Refresh, atau baris baru di luar rentang sumber. Refresh dan periksa Change Data Source.</li>
+    <li><strong>Tanggal tidak bisa dikelompokkan</strong> — sebagian tanggal tersimpan sebagai teks. Ubah menjadi tanggal sungguhan.</li>
+  </ul>
+  <p>Latihan cepat: dari data transaksi Anda, buat tiga pivot — total per cabang, matriks cabang × produk dengan % of Grand Total, dan total per bulan. Bila ketiganya jadi tanpa rumus, Anda sudah menguasai inti pivot table.</p>
+
+  <div class="cta">
+    <h2>Mau Pivot Table Plus Semua Rumus Kantornya?</h2>
+    <p>Ebook <strong>Excel Buat Kerja Beneran</strong> membahas pivot table bersama SUM, IF, COUNTIF/SUMIF, VLOOKUP/XLOOKUP, INDEX-MATCH, fungsi teks dan tanggal, cetak rapi, serta kasus lengkap absensi, stok, dan laporan penjualan — dengan latihan dan kunci jawaban. Sekali bayar Rp20.000.</p>
+    <a class="btn-beli btn-kecil" href="../produk/excel-kantoran.html">Lihat Ebooknya</a>
+  </div>
+</main>
+
+<footer class="situs">
+  <div class="wrap">
+    <h2>Artikel &amp; Produk Lainnya</h2>
+    <ul>
+      <li><a href="rumus-excel-yang-wajib-dikuasai.html">Rumus Excel yang Wajib Dikuasai untuk Kerja Kantoran</a></li>
+      <li><a href="../produk/excel-kantoran.html">Ebook Excel Buat Kerja Beneran — Rp20.000</a></li>
+      <li><a href="../produk/bahasa-inggris-pemula.html">Ebook Ngomong Dulu, Grammar Belakangan — Rp20.000</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

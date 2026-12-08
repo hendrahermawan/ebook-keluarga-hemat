@@ -1,0 +1,15 @@
+# PENTING: GANTI https://hendrahermawan.github.io/ebook-keluarga-hemat dengan domain asli Anda.
+User-agent: *
+Allow: /
+
+# Crawler pencarian AI (menentukan bisa dikutip di jawaban AI) — diizinkan eksplisit
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://hendrahermawan.github.io/ebook-keluarga-hemat/sitemap.xml

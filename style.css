@@ -1,0 +1,109 @@
+/* MPASI Hemat Bahan Lokal — stylesheet bersama, mobile-first, tanpa font/CDN eksternal */
+:root{
+  --krem:#fff8ec; --krem2:#fff1d6; --sage:#5f7d5a; --sage-gelap:#3f5a3c;
+  --sage-muda:#e6efe2; --oranye:#e8762d; --oranye-gelap:#c95f1e;
+  --teks:#2e2a24; --muted:#6b6459; --garis:#e8dcc8; --putih:#ffffff;
+  --radius:16px; --bayang:0 4px 20px rgba(90,70,40,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  background:var(--krem);color:var(--teks);line-height:1.65;font-size:17px}
+a{color:var(--sage-gelap)}
+img{max-width:100%}
+.wrap{max-width:880px;margin:0 auto;padding:0 18px}
+.wrap-lebar{max-width:1040px;margin:0 auto;padding:0 18px}
+
+/* Header / navigasi */
+header.situs{background:var(--putih);border-bottom:1px solid var(--garis);position:sticky;top:0;z-index:10}
+.nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;padding:12px 0}
+.logo{font-weight:800;color:var(--sage-gelap);text-decoration:none;font-size:1.05rem;margin-right:auto}
+.nav a.tautan{color:var(--teks);text-decoration:none;font-size:.95rem}
+.nav a.tautan:hover{text-decoration:underline}
+
+/* Hero */
+.hero{background:linear-gradient(160deg,var(--krem2),var(--sage-muda));padding:44px 0 40px;text-align:center}
+.eyebrow{display:inline-block;background:var(--putih);color:var(--sage-gelap);border:1px solid var(--garis);
+  border-radius:999px;padding:4px 14px;font-size:.85rem;font-weight:700;margin-bottom:14px}
+h1{font-size:1.9rem;line-height:1.25;margin:.2em 0 .4em;color:#24351f}
+h2{font-size:1.45rem;line-height:1.3;margin:1.6em 0 .5em;color:#24351f}
+h3{font-size:1.12rem;margin:1.3em 0 .4em;color:var(--sage-gelap)}
+.hero p.lead{font-size:1.08rem;color:#4a4438;max-width:640px;margin:0 auto 18px}
+.harga-besar{font-size:2rem;font-weight:800;color:var(--oranye-gelap);margin:10px 0 2px}
+.harga-catatan{color:var(--muted);font-size:.92rem;margin:0 0 18px}
+.btn-beli{display:inline-block;background:var(--oranye);color:#fff !important;text-decoration:none;
+  font-weight:800;font-size:1.08rem;padding:15px 34px;border-radius:999px;box-shadow:0 6px 18px rgba(232,118,45,.35);
+  transition:background .15s ease,transform .15s ease}
+.btn-beli:hover{background:var(--oranye-gelap);transform:translateY(-1px)}
+.btn-beli:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.btn-kecil{padding:10px 22px;font-size:.98rem}
+.manfaat-cepat{list-style:none;padding:0;margin:22px auto 0;max-width:560px;text-align:left}
+.manfaat-cepat li{padding:5px 0 5px 30px;position:relative}
+.manfaat-cepat li::before{content:"✓";position:absolute;left:4px;color:var(--sage);font-weight:800}
+
+/* Kartu & grid */
+section.blok{padding:26px 0}
+.grid{display:grid;gap:14px;grid-template-columns:1fr}
+@media(min-width:640px){.grid{grid-template-columns:1fr 1fr}.grid-3{grid-template-columns:1fr 1fr 1fr}}
+.kartu{background:var(--putih);border:1px solid var(--garis);border-radius:var(--radius);
+  padding:18px 20px;box-shadow:var(--bayang)}
+.kartu h3{margin-top:0}
+.kartu .ikon{font-size:1.7rem;line-height:1}
+ul.rapi{padding-left:1.2em} ul.rapi li{margin:.35em 0}
+ol.rapi{padding-left:1.3em} ol.rapi li{margin:.35em 0}
+
+/* Tabel */
+.tabel-bungkus{overflow-x:auto;background:var(--putih);border:1px solid var(--garis);
+  border-radius:var(--radius);box-shadow:var(--bayang);margin:16px 0}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:.95rem}
+caption{text-align:left;font-weight:700;padding:14px 16px 4px;color:var(--sage-gelap)}
+th,td{padding:10px 14px;text-align:left;border-top:1px solid var(--garis);vertical-align:top}
+thead th{background:var(--sage-muda);border-top:none;color:#24351f}
+tbody tr:nth-child(even){background:#fdf6e9}
+
+/* Kotak ajakan / catatan */
+.cta{background:var(--sage-muda);border:1px solid #cfe0c8;border-radius:var(--radius);
+  padding:24px 22px;text-align:center;margin:28px 0}
+.cta h2,.cta h3{margin-top:0}
+.catatan{background:#fff4e0;border:1px solid #f0d9ae;border-radius:12px;padding:14px 18px;font-size:.94rem;margin:18px 0}
+.disclaimer{font-size:.88rem;color:var(--muted)}
+
+/* FAQ accordion */
+.faq-item{background:var(--putih);border:1px solid var(--garis);border-radius:12px;margin:10px 0;overflow:hidden}
+.faq-item button{width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  font:inherit;font-weight:700;padding:15px 18px;color:var(--teks);display:flex;justify-content:space-between;gap:12px}
+.faq-item .faq-isi{padding:0 18px 16px;display:none}
+.faq-item.terbuka .faq-isi{display:block}
+.faq-item .tanda{color:var(--oranye);font-weight:800}
+
+/* Artikel */
+.artikel{padding:30px 0 10px}
+.artikel p{margin:.8em 0}
+.breadcrumb{font-size:.88rem;color:var(--muted);padding-top:18px}
+.breadcrumb a{color:var(--muted)}
+.meta-artikel{color:var(--muted);font-size:.92rem}
+
+/* Footer */
+footer.situs{background:#24351f;color:#e9e2d2;margin-top:44px;padding:34px 0 26px;font-size:.94rem}
+footer.situs a{color:#ffd9ae}
+footer.situs h2{color:#fff;font-size:1.1rem;margin-top:0}
+footer.situs ul{list-style:none;padding:0} footer.situs li{margin:.4em 0}
+
+@media(min-width:720px){
+  h1{font-size:2.5rem} .hero{padding:64px 0 56px} body{font-size:18px}
+}
+
+/* --- Katalog 5 produk --- */
+.grid-produk{grid-template-columns:1fr}
+@media(min-width:640px){.grid-produk{grid-template-columns:1fr 1fr}}
+@media(min-width:960px){.grid-produk{grid-template-columns:1fr 1fr 1fr}}
+.kartu-produk{display:flex;flex-direction:column}
+.kartu-produk h3 a{color:var(--sage-gelap);text-decoration:none}
+.kartu-produk h3 a:hover{text-decoration:underline}
+.kartu-produk p{flex:1}
+.kartu-produk .harga{flex:none;font-size:1.35rem;font-weight:800;color:var(--oranye-gelap);margin:8px 0 12px}
+.btn-lihat{display:inline-block;align-self:flex-start;background:var(--sage);color:#fff !important;
+  text-decoration:none;font-weight:700;padding:10px 22px;border-radius:999px}
+.btn-lihat:hover{background:var(--sage-gelap)}
+.bundle .harga-coret{color:var(--muted);text-decoration:line-through;margin:16px 0 0}
+.bundle .harga-besar{margin-top:2px}
