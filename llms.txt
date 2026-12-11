@@ -31,6 +31,10 @@
 - [Toko Shopee Pertama — Ebook Jualan di Shopee untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/jualan-shopee-pemula.html)
 - [Bahasa Arab dari Nol — Ebook Huruf, Kosakata, dan Percakapan untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/bahasa-arab-dasar-pemula.html)
 
+- [Jawab Tanpa Grogi — Ebook 40 Pertanyaan Wawancara Kerja Fresh Graduate](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/wawancara-kerja-fresh-graduate.html)
+- [Bahasa Jepang dari Nol — Ebook Hiragana, Katakana, dan Percakapan Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/bahasa-jepang-dasar-pemula.html)
+- [Kue Rumahan Tanpa Ribet — Ebook 40 Resep Kue & Camilan Pemula Tanpa Oven](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/kue-camilan-rumahan-pemula.html)
+
 ## Artikel
 - [Anak Belum Bisa Pegang Pensil? Latihan Motorik Halus di Rumah](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/anak-belum-bisa-pegang-pensil.html)
 - [Anak GTM? 10 Penyebab dan Cara Mengatasinya Tanpa Drama](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/anak-gtm-cara-mengatasi.html)
@@ -87,3 +91,19 @@
 ## Catatan
 - Harga semua ebook satuan Rp20.000; paket bundle tersedia di katalog.
 - Isi ebook bersifat panduan umum, bukan pengganti saran profesional (dokter, penasihat keuangan).
+- [Contoh Jawaban Wawancara Kerja Fresh Graduate](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/contoh-jawaban-wawancara-kerja-fresh-graduate.html)
+- [Cara Perkenalan Diri Saat Wawancara Kerja](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-perkenalan-diri-saat-wawancara-kerja.html)
+- [Cara Belajar Bahasa Jepang dari Nol](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-bahasa-jepang-dari-nol.html)
+- [Kosakata Bahasa Jepang Sehari-hari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/kosakata-bahasa-jepang-sehari-hari.html)
+- [Resep Kue Tanpa Oven untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/resep-kue-tanpa-oven-untuk-pemula.html)
+- [Cara Menghitung HPP Kue Rumahan](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menghitung-hpp-kue-rumahan.html)
+
+- [Canva dari Nol — Ebook Desain Poster, Feed, dan Banner Jualan Pakai HP Versi Gratis](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/canva-pemula.html)
+- [Panen dari Teras — Ebook Berkebun Sayur di Pot Lahan Sempit, 12 Sayur Cepat Panen](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/berkebun-sayur-lahan-sempit.html)
+- [Tidur Nyenyak Lagi — Ebook Rutinitas 21 Hari Berhenti Begadang Tanpa Obat](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/tidur-nyenyak-anti-begadang.html)
+- [Cara Membuat Desain Canva untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-desain-canva-untuk-pemula.html)
+- [Ukuran Desain Canva: Instagram, Poster, dan Banner](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/ukuran-desain-canva-instagram-poster-banner.html)
+- [Cara Berkebun Sayur di Rumah Lahan Sempit](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-berkebun-sayur-di-rumah-lahan-sempit.html)
+- [Sayur Cepat Panen untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/sayur-cepat-panen-untuk-pemula.html)
+- [Cara Berhenti Begadang](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-berhenti-begadang.html)
+- [Cara Tidur Nyenyak Tanpa Obat](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-tidur-nyenyak-tanpa-obat.html)
