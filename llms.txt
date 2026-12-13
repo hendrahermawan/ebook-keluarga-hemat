@@ -117,3 +117,13 @@
 - [artikel/contoh-pembukaan-presentasi-yang-menarik.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/contoh-pembukaan-presentasi-yang-menarik.html)
 - [artikel/cara-belajar-skd-cpns-untuk-pemula.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-skd-cpns-untuk-pemula.html)
 - [artikel/jadwal-belajar-cpns-60-hari.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/jadwal-belajar-cpns-60-hari.html)
+
+- [produk/jualan-whatsapp-pemula.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/jualan-whatsapp-pemula.html)
+- [produk/word-google-docs-pemula.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/word-google-docs-pemula.html)
+- [produk/anak-belajar-membaca.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/anak-belajar-membaca.html)
+- [artikel/cara-jualan-di-whatsapp-untuk-pemula.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-jualan-di-whatsapp-untuk-pemula.html)
+- [artikel/template-chat-whatsapp-untuk-jualan.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/template-chat-whatsapp-untuk-jualan.html)
+- [artikel/cara-membuat-daftar-isi-otomatis-di-word.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-daftar-isi-otomatis-di-word.html)
+- [artikel/cara-membuat-nomor-halaman-di-word.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-nomor-halaman-di-word.html)
+- [artikel/cara-mengajari-anak-membaca-di-rumah.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-mengajari-anak-membaca-di-rumah.html)
+- [artikel/tanda-anak-siap-belajar-membaca.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tanda-anak-siap-belajar-membaca.html)
