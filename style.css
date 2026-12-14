@@ -151,3 +151,45 @@ footer.situs ul{list-style:none;padding:0} footer.situs li{margin:.45em 0}
   .btn-lihat{margin:0 12px 12px;padding:10px 8px;font-size:.92rem}
   .nav a.tautan{font-size:.9rem}
 }
+
+/* --- Perkaya toko 14 Des 2026: strip percaya, unggulan, cari/filter, cara beli --- */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.btn-sekunder{display:inline-flex;align-items:center;justify-content:center;min-height:52px;
+  background:var(--putih);color:var(--sage-gelap) !important;border:2px solid var(--sage);
+  text-decoration:none;cursor:pointer;font:inherit;font-weight:700;padding:12px 24px;border-radius:12px}
+.btn-sekunder:hover{background:var(--sage-muda)}
+.btn-sekunder:focus-visible,.chip:focus-visible,#cari-ebook:focus-visible{outline:3px solid var(--sage);outline-offset:2px}
+.strip-percaya{background:var(--putih);border-bottom:1px solid var(--garis);padding:16px 0}
+.strip-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px 18px;text-align:center}
+@media(min-width:760px){.strip-grid{grid-template-columns:repeat(4,1fr)}}
+.strip-grid strong{display:block;font-family:var(--serif);font-size:1.18rem;color:#22331d}
+.strip-grid span{font-size:.88rem;color:var(--muted)}
+.subjudul{color:#4c463c;max-width:720px;margin:.2em 0 18px}
+.blok-unggulan{background:#fdf3df;border-bottom:1px solid var(--garis)}
+.label-unggulan{display:inline-block;margin:12px 16px 0;background:var(--oranye);color:#fff;
+  font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  padding:3px 9px;border-radius:999px}
+.kartu-unggulan h3{margin-top:8px}
+.toolbar-katalog{margin:0 0 18px}
+#cari-ebook{width:100%;min-height:52px;font:inherit;font-size:1rem;padding:12px 16px;
+  border:2px solid var(--garis);border-radius:12px;background:var(--putih);color:var(--teks)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 6px}
+.chip{min-height:44px;font:inherit;font-size:.92rem;font-weight:700;cursor:pointer;
+  padding:9px 15px;border-radius:999px;border:2px solid var(--sage);
+  background:var(--putih);color:var(--sage-gelap)}
+.chip:hover{background:var(--sage-muda)}
+.chip.aktif{background:var(--sage);color:#fff}
+.hasil-cari{font-size:.92rem;color:var(--muted);margin:8px 0 0}
+.kosong-cari{background:var(--putih);border:1px dashed var(--garis);border-radius:12px;padding:16px}
+.tautan-tombol{font:inherit;font-weight:700;background:none;border:none;cursor:pointer;
+  color:var(--sage-gelap);text-decoration:underline;padding:4px}
+.kartu-produk[hidden]{display:none}
+ol.langkah{list-style:none;counter-reset:langkah;padding:0;margin:18px 0}
+ol.langkah li{counter-increment:langkah;background:var(--putih);border:1px solid var(--garis);
+  border-radius:var(--radius);box-shadow:var(--bayang);padding:16px 18px 16px 64px;
+  position:relative;margin:12px 0}
+ol.langkah li::before{content:counter(langkah);position:absolute;left:16px;top:14px;
+  width:34px;height:34px;border-radius:50%;background:var(--oranye);color:#fff;
+  font-weight:800;display:flex;align-items:center;justify-content:center}
+.bagikan{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
+#salin-status{font-size:.92rem;color:var(--sage-gelap);font-weight:700;word-break:break-all}
