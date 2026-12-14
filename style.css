@@ -193,3 +193,16 @@ ol.langkah li::before{content:counter(langkah);position:absolute;left:16px;top:1
   font-weight:800;display:flex;align-items:center;justify-content:center}
 .bagikan{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:20px}
 #salin-status{font-size:.92rem;color:var(--sage-gelap);font-weight:700;word-break:break-all}
+
+/* --- Aplikasi Kecil 15 Des 2026: section + kartu aplikasi, sampul utuh (object-fit:contain dari .kartu-produk .sampul) --- */
+.blok-aplikasi{background:var(--sage-muda);border-top:1px solid var(--garis);border-bottom:1px solid var(--garis)}
+.label-aplikasi{display:inline-block;margin:12px 16px 0;background:var(--sage);color:#fff;
+  font-size:.72rem;font-weight:800;letter-spacing:.04em;text-transform:uppercase;
+  padding:3px 9px;border-radius:999px;align-self:flex-start}
+.kartu-aplikasi h3{margin-top:8px}
+.btn-aplikasi-beli{background:var(--oranye)}
+.btn-aplikasi-beli:hover{background:var(--oranye-gelap)}
+.btn-aplikasi-beli:active{background:#7a350b}
+@media(max-width:479px){
+  .label-aplikasi{margin:10px 12px 0}
+}
