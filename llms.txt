@@ -1,5 +1,5 @@
 # Ebook Keluarga Hemat
-> Katalog ebook praktis bahasa Indonesia, semua Rp20.000, dijual lewat Lynk.id (https://lynk.id/indahhriana). Topik: keluarga, keuangan, anak, karier, usaha, bahasa, kesehatan, dan keterampilan sehari-hari.
+> Katalog ebook praktis bahasa Indonesia, semua Rp5.000, dijual lewat Lynk.id (https://lynk.id/indahhriana). Topik: keluarga, keuangan, anak, karier, usaha, bahasa, kesehatan, dan keterampilan sehari-hari.
 
 ## Katalog
 - [Beranda katalog](https://hendrahermawan.github.io/ebook-keluarga-hemat/): semua ebook dan paket bundle.
@@ -89,7 +89,7 @@
 - [Kosakata Bahasa Arab Sehari-hari: Arab, Latin, dan Artinya](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/kosakata-bahasa-arab-sehari-hari.html)
 
 ## Catatan
-- Harga semua ebook satuan Rp20.000; paket bundle tersedia di katalog.
+- Harga semua ebook satuan Rp5.000; paket bundle tersedia di katalog.
 - Isi ebook bersifat panduan umum, bukan pengganti saran profesional (dokter, penasihat keuangan).
 - [Contoh Jawaban Wawancara Kerja Fresh Graduate](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/contoh-jawaban-wawancara-kerja-fresh-graduate.html)
 - [Cara Perkenalan Diri Saat Wawancara Kerja](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-perkenalan-diri-saat-wawancara-kerja.html)
@@ -127,3 +127,65 @@
 - [artikel/cara-membuat-nomor-halaman-di-word.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-nomor-halaman-di-word.html)
 - [artikel/cara-mengajari-anak-membaca-di-rumah.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-mengajari-anak-membaca-di-rumah.html)
 - [artikel/tanda-anak-siap-belajar-membaca.html](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tanda-anak-siap-belajar-membaca.html)
+
+## Batch 14 Des 2026
+- [Bekal Anak Sekolah Hemat: 30 Hari Menu Praktis Anti Bosan dari Bahan Pasar](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/bekal-anak-sekolah-hemat.html)
+- [Masakan Ayam Rumahan: 40 Resep Praktis dari Satu Bahan Favorit Keluarga](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/masakan-ayam-rumahan.html)
+- [Merawat Kucing Rumahan untuk Pemula: Pakan, Litter Box, Vaksin, dan Bahasa Tubuh Kucing](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/merawat-kucing-rumahan.html)
+- [Menjahit Dasar untuk Pemula: Dari Pasang Kancing sampai Bikin Tote Bag Sendiri di Rumah](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/menjahit-dasar-pemula.html)
+- [Belajar Gitar Akustik untuk Pemula: Chord Dasar dan Latihan 30 Hari sampai Bisa Mengiringi Lagu](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/belajar-gitar-akustik-pemula.html)
+- [Menggambar untuk Pemula: Latihan Sketsa 30 Hari dari Garis, Bentuk, sampai Wajah Sederhana](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/menggambar-sketsa-pemula.html)
+- [Matematika Anak SD di Rumah: Panduan Orang Tua Kelas 1-3 dengan Permainan dan Benda Sehari-hari](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/matematika-anak-sd.html)
+- [Bahasa Inggris Percakapan Sehari-hari: 500 Frasa Praktis untuk Belanja, Kerja, dan Perjalanan](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/bahasa-inggris-percakapan-harian.html)
+- [Microsoft PowerPoint untuk Pemula: Bikin Presentasi Rapi untuk Sekolah, Kerja, dan Jualan](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/powerpoint-pemula.html)
+- [Editing Video CapCut untuk Pemula: Potong, Teks, Musik, dan Ekspor Video Rapi dari HP](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/editing-video-capcut-pemula.html)
+- [Jualan di TikTok Shop untuk Pemula: Buka Toko, Upload Produk, dan Live Jualan Pertama](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/jualan-tiktok-shop-pemula.html)
+- [Freelance untuk Pemula: Mulai dari Skill yang Sudah Kamu Punya, Tanpa Modal Besar](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/freelance-pemula.html)
+- [Kesehatan Gigi dan Mulut Keluarga: Sikat Gigi Benar, Cegah Lubang, dan Kapan Harus ke Dokter Gigi](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/kesehatan-gigi-keluarga.html)
+- [Asam Urat dan Nyeri Sendi: Panduan Gaya Hidup, Makanan, dan Kapan Harus Periksa ke Dokter](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/asam-urat-nyeri-sendi.html)
+- [Ibu Hamil Sehat: Panduan Trimester 1-3, Makanan, Kontrol Kehamilan, dan Persiapan Melahirkan](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/ibu-hamil-sehat.html)
+- [Hafalan Juz Amma untuk Anak dan Pemula: Metode Sedikit-sedikit, Rutin, dan Menyenangkan](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/hafalan-juz-amma.html)
+- [Komunikasi Pasangan dan Keluarga: Ngobrol Tanpa Meledak, Mendengar Tanpa Menghakimi](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/komunikasi-pasangan-keluarga.html)
+- [Merapikan Rumah Kecil: Decluttering Bertahap, Penyimpanan Murah, dan Jadwal Bersih-Bersih Ringan](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/merapikan-rumah-kecil.html)
+- [Merajut Dasar untuk Pemula: Tusuk Rantai sampai Bikin Syal dan Tas Sederhana](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/merajut-dasar-pemula.html)
+- [Merawat Ikan Cupang untuk Pemula: Air, Pakan, Wadah Layak, dan Tanda Ikan Sakit](https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/merawat-ikan-cupang.html)
+- [Ide Bekal Anak Sekolah Hemat dan Praktis untuk Seminggu](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/ide-bekal-anak-sekolah-hemat.html)
+- [Bekal Anak Anti Basi: Cara Menyimpan dan Membawa Bekal dengan Aman](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/bekal-anak-anti-basi.html)
+- [Resep Ayam Rumahan Praktis untuk Menu Sehari-hari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/resep-ayam-rumahan-praktis.html)
+- [Cara Menyimpan Ayam di Kulkas agar Awet dan Aman](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menyimpan-ayam-di-kulkas.html)
+- [Cara Merawat Kucing untuk Pemula di Rumah](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-merawat-kucing-untuk-pemula.html)
+- [Tanda Kucing Sakit yang Harus Segera ke Dokter Hewan](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tanda-kucing-sakit-harus-ke-dokter-hewan.html)
+- [Cara Belajar Menjahit untuk Pemula dari Nol di Rumah](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-menjahit-untuk-pemula.html)
+- [Jahitan Tangan Dasar yang Wajib Dikuasai Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/jahitan-tangan-dasar-yang-wajib-dikuasai.html)
+- [Chord Gitar Dasar untuk Pemula dan Cara Pindah Chord](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/chord-gitar-dasar-untuk-pemula.html)
+- [Cara Belajar Gitar Sendiri di Rumah untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-gitar-sendiri-di-rumah.html)
+- [Cara Belajar Menggambar untuk Pemula dari Nol](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-menggambar-untuk-pemula.html)
+- [Latihan Sketsa Harian Sederhana untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/latihan-sketsa-harian-untuk-pemula.html)
+- [Cara Mengajari Matematika Anak SD di Rumah Tanpa Drama](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-mengajari-matematika-anak-sd-di-rumah.html)
+- [Permainan Matematika Anak di Rumah Pakai Benda Sehari-hari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/permainan-matematika-anak-di-rumah.html)
+- [Frasa Bahasa Inggris Sehari-hari yang Paling Sering Dipakai](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/frasa-bahasa-inggris-sehari-hari.html)
+- [Bahasa Inggris untuk Belanja dan Perjalanan: Frasa Praktis](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/bahasa-inggris-untuk-belanja-dan-perjalanan.html)
+- [Cara Membuat Presentasi PowerPoint yang Rapi dan Enak Dilihat](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-membuat-presentasi-powerpoint-yang-rapi.html)
+- [Tips Slide Presentasi agar Tidak Membosankan](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-slide-presentasi-tidak-membosankan.html)
+- [Cara Edit Video di CapCut untuk Pemula dari HP](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-edit-video-di-capcut-untuk-pemula.html)
+- [Cara Bikin Subtitle Video di CapCut agar Rapi](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-bikin-subtitle-video-capcut.html)
+- [Cara Jualan di TikTok Shop untuk Pemula dari Nol](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-jualan-di-tiktok-shop-untuk-pemula.html)
+- [Tips Live Jualan di TikTok Pertama Kali untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-live-jualan-tiktok-pertama-kali.html)
+- [Cara Mulai Freelance untuk Pemula dari Skill yang Ada](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-mulai-freelance-untuk-pemula.html)
+- [Cara Menentukan Harga Jasa Freelance untuk Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menentukan-harga-jasa-freelance.html)
+- [Cara Sikat Gigi yang Benar untuk Anak dan Dewasa](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-sikat-gigi-yang-benar.html)
+- [Penyebab Gigi Berlubang dan Cara Mencegahnya](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/penyebab-gigi-berlubang-dan-pencegahannya.html)
+- [Makanan Pemicu Asam Urat yang Perlu Dibatasi](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/makanan-pemicu-asam-urat.html)
+- [Cara Menjaga Asam Urat dengan Gaya Hidup Sehari-hari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menurunkan-asam-urat-dengan-gaya-hidup.html)
+- [Makanan Ibu Hamil yang Dianjurkan dan yang Dihindari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/makanan-ibu-hamil-yang-dianjurkan.html)
+- [Tanda Bahaya Kehamilan yang Harus Segera Diperiksa](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tanda-bahaya-kehamilan-harus-periksa.html)
+- [Cara Menghafal Juz Amma untuk Anak agar Menyenangkan](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menghafal-juz-amma-untuk-anak.html)
+- [Metode Murajaah Hafalan agar Tidak Cepat Lupa](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/metode-murajaah-hafalan-agar-tidak-lupa.html)
+- [Cara Komunikasi dengan Pasangan Tanpa Berujung Bertengkar](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-komunikasi-dengan-pasangan-tanpa-bertengkar.html)
+- [Cara Menyampaikan Keluhan Tanpa Menyalahkan Pasangan](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-menyampaikan-keluhan-tanpa-menyalahkan.html)
+- [Cara Merapikan Rumah Kecil agar Terasa Lebih Lega](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-merapikan-rumah-kecil-agar-lega.html)
+- [Jadwal Bersih-Bersih Rumah 15 Menit Sehari](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/jadwal-bersih-bersih-rumah-15-menit.html)
+- [Cara Belajar Merajut (Crochet) untuk Pemula dari Nol](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-belajar-merajut-untuk-pemula.html)
+- [Tusuk Dasar Crochet yang Wajib Dikuasai Pemula](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tusuk-dasar-crochet-yang-wajib-dikuasai.html)
+- [Cara Merawat Ikan Cupang untuk Pemula agar Sehat](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/cara-merawat-ikan-cupang-untuk-pemula.html)
+- [Tanda Ikan Cupang Sakit dan Langkah Awal Menanganinya](https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tanda-ikan-cupang-sakit.html)
