@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar</title>
+<meta name="description" content="Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website interaktif">
+<link rel="canonical" href="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/panduan-javascript-pemula.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar">
+<meta property="og:description" content="Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website interaktif">
+<meta property="og:url" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/panduan-javascript-pemula.html">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar",
+  "description": "Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website interaktif",
+  "inLanguage": "id-ID",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebook Keluarga Hemat"
+  },
+  "mainEntityOfPage": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/panduan-javascript-pemula.html",
+  "image": [
+    "https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg"
+  ],
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/"}, {"@type": "ListItem", "position": 2, "name": "JavaScript untuk Pemula", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/javascript-pemula.html"}, {"@type": "ListItem", "position": 3, "name": "Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/panduan-javascript-pemula.html"}]}
+</script>
+</head>
+<body>
+<header class="situs"><div class="wrap-lebar nav">
+<a class="logo" href="../index.html">🏠 Ebook Keluarga Hemat</a>
+<a class="tautan" href="../index.html">Katalog</a>
+<a class="tautan" href="../produk/javascript-pemula.html">JavaScript untuk Pemula</a>
+<a class="tautan" href="../produk/python-pemula.html">Ebook Terkait</a>
+</div></header>
+<main class="wrap artikel">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a> › <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula</a> › Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar</nav>
+<h1>Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar</h1>
+<p class="meta-artikel">Panduan praktis dari Ebook Keluarga Hemat · Terbit 2026-12-15</p>
+<p><strong>Jawaban ringkas:</strong> JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website interaktif kecil dengan kode benar siap coba. Artikel ini merangkum langkah awalnya dari ebook <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula: Website Interaktif Pertama</a> (PDF 55 halaman, Rp5.000), supaya Anda bisa mulai praktik hari ini juga tanpa janji hasil muluk.</p>
+<h2>Kenalan dengan JavaScript dan Persiapan Alat</h2>
+<p>JavaScript adalah bahasa pemrograman yang awalnya dibuat untuk membuat halaman web interaktif di browser. Sekarang JavaScript juga dipakai di server, aplikasi mobile, dan berbagai tempat lain, tetapi di buku ini fokus kita adalah JavaScript di browser. Itu pilihan yang masuk akal untuk pemula karena hasilnya langsung terlihat dan alatnya sudah ada di komputer atau laptop mana pun: browser.</p>
+<p>Bayangkan sebuah halaman web seperti sebuah warung. HTML adalah bangunan dan daftar menu yang terpajang. CSS adalah cat dinding, tata letak meja, dan tulisan yang rapi. JavaScript adalah pelayannya: menerima pesanan saat tombol diklik, menghitung total, memeriksa apakah pesanan sudah lengkap, dan mengambil stok dari dapur atau server. Tanpa JavaScript, halaman tetap bisa dibaca, tetapi tidak bisa merespons banyak hal.</p>
+<p>Contoh hal yang dikerjakan JavaScript di website sehari-hari antara lain membuka menu navigasi di layar kecil, menampilkan galeri foto, memeriksa form pendaftaran sebelum dikirim, menghitung keranjang belanja, menampilkan jam berjalan, dan memuat data baru tanpa memuat ulang seluruh halaman.</p>
+<h2>HTML dan CSS Dasar Seperlunya</h2>
+<p>HTML atau HyperText Markup Language menyusun isi halaman dengan elemen yang ditandai tag. Kebanyakan elemen punya tag pembuka dan tag penutup, misalnya `&lt;p&gt;Isi paragraf&lt;/p&gt;`. Berikut kerangka halaman yang akan kita pakai berulang kali.</p>
+<p>```html &lt;!DOCTYPE html&gt; &lt;html lang=&quot;id&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;UTF-8&quot;&gt;   &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;   &lt;title&gt;Judul Halaman&lt;/title&gt;   &lt;style&gt;     body { font-family: Arial, sans-serif; margin: 24px; }   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;h1&gt;Judul Besar&lt;/h1&gt;   &lt;p&gt;Ini paragraf.&lt;/p&gt;   &lt;script&gt;     console.log(&quot;Halaman siap&quot;);   &lt;/script&gt; &lt;/body&gt; &lt;/html&gt; ```</p>
+<p>Baris `&lt;!DOCTYPE html&gt;` memberi tahu browser bahwa ini dokumen HTML modern. Bagian head berisi keterangan halaman seperti judul tab dan pengaturan tampilan, sedangkan body berisi semua yang terlihat pengguna. Meta viewport membantu tampilan di layar ponsel. Tag style berisi CSS, dan tag script berisi JavaScript.</p>
+<h2>Variabel let dan const serta Tipe Data</h2>
+<p>Variabel adalah tempat menyimpan nilai dengan nama tertentu, supaya nilai itu bisa dipakai dan diubah di banyak tempat. Bayangkan kotak berlabel: labelnya adalah nama variabel, isinya adalah nilai. Di JavaScript modern, variabel dibuat dengan kata kunci `let` atau `const`.</p>
+<p>Baris pertama membuat variabel `skor` berisi angka 0. Baris kedua membuat `namaPemain` berisi teks Rina. Kemudian `skor` diubah menjadi 10. Perhatikan bahwa saat mengubah isi variabel, kata `let` tidak ditulis lagi. Menulis `let skor` dua kali akan menimbulkan error karena variabel yang sama dideklarasikan ulang.</p>
+<p>`let` dipakai untuk nilai yang memang akan berubah, seperti skor, jumlah klik, atau total belanja. `const` dipakai untuk nilai yang tidak diganti setelah dibuat, seperti nama aplikasi, harga tetap, atau elemen halaman yang dipilih sekali. Bila kamu mencoba mengubah variabel `const`, JavaScript akan memberi error. Itu justru bagus, karena error tersebut melindungi kita dari perubahan yang tidak disengaja.</p>
+<h2>Operator dan Percabangan if/else</h2>
+<p>Modulo berguna untuk memeriksa genap atau ganjil: angka genap bila sisa baginya dengan 2 adalah 0. Urutan pengerjaan mengikuti aturan matematika, perkalian dan pembagian sebelum penjumlahan dan pengurangan. Gunakan tanda kurung untuk memperjelas maksud.</p>
+<p>```javascript const harga = 25000; const jumlah = 4; const diskonPersen = 10; const subtotal = harga * jumlah; const potongan = subtotal * diskonPersen / 100; const totalBayar = subtotal - potongan; console.log(subtotal); // 100000 console.log(totalBayar); // 90000 ```</p>
+<p>Ada juga operator penugasan gabungan yang memperpendek penulisan perubahan variabel: `skor += 5` sama dengan `skor = skor + 5`, begitu pula `-=`, `*=`, dan `/=`. Operator `skor++` menambah satu, dan `skor--` mengurangi satu.</p>
+<h2>Perulangan dengan Loop</h2>
+<p>Komputer unggul dalam mengulang pekerjaan yang sama berkali-kali tanpa lelah dan tanpa salah hitung. Loop atau perulangan adalah cara memerintahkan pengulangan itu. Tanpa loop, mencetak angka 1 sampai 100 berarti menulis seratus baris. Dengan loop, cukup beberapa baris.</p>
+<p>Kode ini mencetak Putaran ke-1 sampai Putaran ke-5. Variabel `i` mulai dari 1, loop berjalan selama `i &lt;= 5`, dan tiap selesai satu putaran `i` bertambah satu. Bila kondisi tidak pernah menjadi false, loop berjalan selamanya dan halaman bisa membeku. Karena itu selalu pastikan variabel penghitung bergerak menuju batas akhir.</p>
+<p>```javascript let saldo = 100000; let bulan = 0; while (saldo &lt; 150000) {   saldo += 10000;   bulan++; } console.log(bulan); // 5 console.log(saldo); // 150000 ```</p>
+<h2>Function, Membungkus Pekerjaan yang Berulang</h2>
+<p>Function adalah blok kode bernama yang bisa dipanggil berkali-kali. Daripada menulis rumus yang sama di sepuluh tempat, tulis sekali sebagai function, lalu panggil namanya. Bila rumusnya berubah, cukup ubah di satu tempat.</p>
+<p>```javascript function sapa(nama) {   return `Halo, ${nama}! Selamat belajar.`; } console.log(sapa(&quot;Rina&quot;)); // Halo, Rina! Selamat belajar. console.log(sapa(&quot;Budi&quot;)); // Halo, Budi! Selamat belajar. ```</p>
+<p>Kata `function` diikuti nama function dan tanda kurung berisi parameter, yaitu masukan yang diterima. Isi function ditulis di dalam kurung kurawal. Kata `return` mengembalikan hasil ke pemanggil dan menghentikan function saat itu juga. Nilai yang diberikan saat memanggil, seperti &quot;Rina&quot;, disebut argumen.</p>
+<h2>Array, Menyimpan Banyak Nilai dalam Satu Variabel</h2>
+<p>```javascript const menu = [&quot;Nasi goreng&quot;, &quot;Mie ayam&quot;, &quot;Soto&quot;, &quot;Rendang&quot;]; console.log(menu[0]); // Nasi goreng console.log(menu[2]); // Soto console.log(menu.length); // 4 console.log(menu[menu.length - 1]); // Rendang, item terakhir menu[1] = &quot;Mie goreng&quot;; console.log(menu); // [&quot;Nasi goreng&quot;, &quot;Mie goreng&quot;, &quot;Soto&quot;, &quot;Rendang&quot;] ```</p>
+<p>Walaupun array dibuat dengan `const`, isinya tetap boleh diubah, ditambah, dan dikurangi. Yang tidak boleh adalah mengganti variabelnya menunjuk array lain. Hal yang sama berlaku untuk object di bab berikutnya.</p>
+<p>```javascript const belanja = [&quot;Beras&quot;, &quot;Telur&quot;, &quot;Minyak&quot;]; belanja.push(&quot;Gula&quot;); console.log(belanja); // [&quot;Beras&quot;, &quot;Telur&quot;, &quot;Minyak&quot;, &quot;Gula&quot;] const terakhir = belanja.pop(); console.log(terakhir); // Gula console.log(belanja.includes(&quot;Telur&quot;)); // true console.log(belanja.join(&quot; - &quot;)); // Beras - Telur - Minyak belanja.splice(1, 1); // hapus 1 item mulai indeks 1, yaitu Telur console.log(belanja); // [&quot;Beras&quot;, &quot;Minyak&quot;] ```</p>
+
+<h2>Langkah Berikutnya</h2>
+<p>Kalau ingin panduan lengkapnya — urutan bab penuh, tabel, checklist, dan contoh terisi — ebooknya tersedia sebagai file PDF yang bisa dibaca di HP: <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula — Rp5.000</a>. Baca juga artikel pendampingnya, <a href="../artikel/tips-javascript-pemula.html">Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya</a>, dan ebook terkait di <a href="../produk/python-pemula.html">katalog kami</a>.</p>
+<p class="disclaimer">Catatan: artikel ini edukasi umum dan tidak menjanjikan hasil tertentu. Untuk topik kesehatan, bukan pengganti nasihat dokter atau tenaga profesional.</p>
+</main>
+<footer class="situs"><div class="wrap">
+<ul>
+<li><a href="../produk/javascript-pemula.html">JavaScript untuk Pemula — Rp5.000</a></li>
+<li><a href="../artikel/tips-javascript-pemula.html">Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya</a></li>
+<li><a href="../index.html">Katalog Semua Ebook</a></li>
+</ul>
+<p class="disclaimer" style="color:#cfc6b2">© <span id="tahun">2026</span> Ebook Keluarga Hemat.</p>
+</div></footer>
+<script>
+document.querySelectorAll('.faq-item button').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,terbuka=item.classList.toggle('terbuka');btn.setAttribute('aria-expanded',terbuka);btn.querySelector('.tanda').textContent=terbuka?'−':'+';});});
+var t=document.getElementById('tahun'); if(t) t.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>

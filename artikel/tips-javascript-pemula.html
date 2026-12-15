@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya</title>
+<meta name="description" content="Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website inte">
+<link rel="canonical" href="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-javascript-pemula.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya">
+<meta property="og:description" content="Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website inte">
+<meta property="og:url" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-javascript-pemula.html">
+<meta property="og:locale" content="id_ID">
+<meta property="og:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg">
+<link rel="stylesheet" href="../style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya",
+  "description": "Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya. JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website inte",
+  "inLanguage": "id-ID",
+  "author": {
+    "@type": "Organization",
+    "name": "Ebook Keluarga Hemat"
+  },
+  "mainEntityOfPage": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-javascript-pemula.html",
+  "image": [
+    "https://hendrahermawan.github.io/ebook-keluarga-hemat/og-default.jpg"
+  ],
+  "datePublished": "2026-12-15",
+  "dateModified": "2026-12-15"
+}
+</script>
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Beranda", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/"}, {"@type": "ListItem", "position": 2, "name": "JavaScript untuk Pemula", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/produk/javascript-pemula.html"}, {"@type": "ListItem", "position": 3, "name": "Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya", "item": "https://hendrahermawan.github.io/ebook-keluarga-hemat/artikel/tips-javascript-pemula.html"}]}
+</script>
+</head>
+<body>
+<header class="situs"><div class="wrap-lebar nav">
+<a class="logo" href="../index.html">🏠 Ebook Keluarga Hemat</a>
+<a class="tautan" href="../index.html">Katalog</a>
+<a class="tautan" href="../produk/javascript-pemula.html">JavaScript untuk Pemula</a>
+<a class="tautan" href="../produk/python-pemula.html">Ebook Terkait</a>
+</div></header>
+<main class="wrap artikel">
+<nav class="breadcrumb" aria-label="Breadcrumb"><a href="../index.html">Beranda</a> › <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula</a> › Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya</nav>
+<h1>Tips JavaScript untuk Pemula: Kesalahan Umum Pemula dan Cara Menghindarinya</h1>
+<p class="meta-artikel">Panduan praktis dari Ebook Keluarga Hemat · Terbit 2026-12-15</p>
+<p><strong>Jawaban ringkas:</strong> JavaScript untuk pemula: variabel, fungsi, DOM, event, dan proyek website interaktif kecil dengan kode benar siap coba. Artikel ini merangkum langkah awalnya dari ebook <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula: Website Interaktif Pertama</a> (PDF 55 halaman, Rp5.000), supaya Anda bisa mulai praktik hari ini juga tanpa janji hasil muluk.</p>
+<h2>Object, Mengelompokkan Data yang Saling Berkaitan</h2>
+<p>Object mengelompokkan data yang berkaitan dalam pasangan nama sifat dan nilai, disebut property. Bila array cocok untuk daftar sejenis, object cocok untuk menggambarkan satu hal dengan banyak keterangan, misalnya satu pengguna, satu produk, atau satu tugas.</p>
+<p>```javascript const pengguna = {   nama: &quot;Rina&quot;,   umur: 24,   kota: &quot;Bandung&quot;,   aktif: true, }; console.log(pengguna.nama); // Rina console.log(pengguna[&quot;kota&quot;]); // Bandung pengguna.umur = 25; pengguna.email = &quot;rina@contoh.com&quot;; console.log(pengguna); ```</p>
+<p>Property diakses dengan titik diikuti nama property, atau kurung siku berisi string nama property. Cara titik lebih umum. Cara kurung siku berguna bila nama property tersimpan dalam variabel.</p>
+<h2>DOM dan querySelector, Menghubungkan JavaScript ke Halaman</h2>
+<p>DOM atau Document Object Model adalah representasi halaman HTML yang bisa diakses dan diubah JavaScript. Setiap elemen HTML menjadi object yang bisa dipilih, dibaca isinya, diubah teksnya, diganti gayanya, bahkan dibuat dan dihapus. Semua perubahan tampilan tanpa memuat ulang halaman bekerja lewat DOM.</p>
+<p>Cara modern memilih elemen adalah `document.querySelector`, yang menerima pemilih CSS yang sama seperti di stylesheet. Ia mengembalikan elemen pertama yang cocok, atau `null` bila tidak ada yang cocok. Pasangannya, `document.querySelectorAll`, mengembalikan semua elemen yang cocok dalam bentuk daftar yang bisa di-loop dengan forEach.</p>
+<p>```javascript const judul = document.querySelector(&quot;#judul&quot;); // berdasarkan id const tombol = document.querySelector(&quot;.tombol-utama&quot;); // berdasarkan class const paragrafPertama = document.querySelector(&quot;p&quot;); // berdasarkan nama elemen const semuaKartu = document.querySelectorAll(&quot;.kartu&quot;); console.log(semuaKartu.length); semuaKartu.forEach((kartu) =&gt; {   console.log(kartu.textContent); }); ```</p>
+<h2>Event Click, Input, dan Validasi Form</h2>
+<p>Event adalah kejadian di halaman: tombol diklik, tombol keyboard ditekan, isian berubah, form dikirim, halaman selesai dimuat. JavaScript bisa menunggu kejadian tersebut dengan `addEventListener`, lalu menjalankan function sebagai tanggapan. Function penanggap ini disebut event handler atau listener.</p>
+<p>```html &lt;button id=&quot;tombol&quot;&gt;Klik Saya&lt;/button&gt; &lt;p id=&quot;hasil&quot;&gt;Belum diklik&lt;/p&gt; &lt;script&gt;   const tombol = document.querySelector(&quot;#tombol&quot;);   const hasil = document.querySelector(&quot;#hasil&quot;);   let jumlahKlik = 0;   tombol.addEventListener(&quot;click&quot;, function () {     jumlahKlik++;     hasil.textContent = `Sudah diklik ${jumlahKlik} kali`;   }); &lt;/script&gt; ```</p>
+<p>Inilah cikal bakal proyek penghitung klik di Bab 13. Polanya selalu sama: pilih elemen, pasang listener untuk jenis event tertentu, dan di dalam handler ubah data lalu perbarui tampilan.</p>
+<h2>localStorage, Menyimpan Data di Browser</h2>
+<p>Variabel JavaScript hidup hanya selama halaman terbuka. Begitu halaman dimuat ulang atau tab ditutup, semua data hilang. Untuk aplikasi seperti to-do list, itu menyebalkan: tugas yang sudah ditulis lenyap. Browser menyediakan localStorage, tempat penyimpanan kecil di perangkat pengguna yang bertahan walaupun browser ditutup.</p>
+<p>localStorage menyimpan pasangan kunci dan nilai, dan keduanya harus berupa string. Kapasitasnya sekitar lima megabita per situs, cukup untuk teks dan data kecil, tidak cocok untuk file besar. Data localStorage terikat pada asal situs yang sama, jadi situs lain tidak bisa membacanya. Data ini juga tidak terkirim ke server secara otomatis, dan pengguna bisa menghapusnya kapan pun lewat pengaturan browser. Karena itu localStorage cocok untuk preferensi dan data latihan, bukan untuk data penting satu-satunya.</p>
+<p>```javascript localStorage.setItem(&quot;nama&quot;, &quot;Rina&quot;); // menyimpan const nama = localStorage.getItem(&quot;nama&quot;); // membaca, null bila tidak ada console.log(nama); // Rina localStorage.removeItem(&quot;nama&quot;); // menghapus satu kunci console.log(localStorage.getItem(&quot;nama&quot;)); // null // localStorage.clear(); // menghapus semua kunci situs ini, hati-hati ```</p>
+<h2>Fetch API dengan async/await dan try/catch</h2>
+<p>API atau Application Programming Interface adalah cara satu program meminta data atau layanan ke program lain. Di web, API biasanya berupa alamat URL yang bila diminta akan membalas data, umumnya dalam format JSON. Contohnya API cuaca membalas suhu kota, API kurs membalas nilai tukar, dan API latihan membalas data contoh untuk belajar.</p>
+<p>Di JavaScript browser, cara modern meminta data adalah function `fetch`. Fetch bekerja secara asynchronous, artinya JavaScript tidak berhenti menunggu balasan jaringan. Halaman tetap bisa diklik sementara data sedang diambil. Karena balasan datang belakangan, kita perlu cara menulis kode yang menunggu hasil tanpa membekukan halaman. Cara itu adalah async/await.</p>
+<p>Fetch mengembalikan sebuah Promise, yaitu janji bahwa hasil akan tersedia nanti, entah berhasil atau gagal. Kata `await` menunggu Promise selesai dan mengambil hasilnya. Await hanya boleh dipakai di dalam function yang ditandai `async`, atau di tingkat atas module. Untuk latihan kita, selalu bungkus pemakaian await di dalam async function.</p>
+<h2>Proyek Bertahap, Lima Aplikasi Kecil</h2>
+<p>Bab ini menggabungkan semua yang sudah dipelajari menjadi lima proyek. Kerjakan berurutan, karena tiap proyek menambah satu lapisan kemampuan. Simpan tiap proyek sebagai file HTML terpisah. Setelah proyek berjalan, ubah tampilannya dan tambah satu fitur kecil versimu sendiri. Di situlah proyek latihan berubah menjadi karya.</p>
+<p>```html &lt;!DOCTYPE html&gt; &lt;html lang=&quot;id&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;UTF-8&quot;&gt;   &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;   &lt;title&gt;Penghitung Klik&lt;/title&gt;   &lt;style&gt;     body { font-family: Arial, sans-serif; margin: 24px; text-align: center; }     #angka { font-size: 64px; margin: 16px 0; }     button { padding: 10px 18px; margin: 4px; border: none; border-radius: 8px; background: #146c43; color: white; cursor: pointer; }     button.abu { background: #6c757d; }   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;h1&gt;Penghitung Klik&lt;/h1&gt;   &lt;p id=&quot;angka&quot;&gt;0&lt;/p&gt;   &lt;button id=&quot;tambah&quot;&gt;Tambah&lt;/button&gt;   &lt;button id=&quot;kurang&quot;&gt;Kurang&lt;/button&gt;   &lt;button id=&quot;reset&quot; class=&quot;abu&quot;&gt;Reset&lt;/button&gt;   &lt;script&gt;     let hitungan = 0;     const angka = document.querySelector(&quot;#angka&quot;);     function render() {       angka.textContent = hitungan;     }     document.querySelector(&quot;#tambah&quot;).addEventListener(&quot;click&quot;, function () {       hitungan++;       render();     });     document.querySelector(&quot;#kurang&quot;).addEventListener(&quot;click&quot;, function () {       hitungan--;       render();     });     document.querySelector(&quot;#reset&quot;).addEventListener(&quot;click&quot;, function () {       hitungan = 0;       render();     });     render();   &lt;/script&gt; &lt;/body&gt; &lt;/html&gt; ```</p>
+<p>```html &lt;!DOCTYPE html&gt; &lt;html lang=&quot;id&quot;&gt; &lt;head&gt;   &lt;meta charset=&quot;UTF-8&quot;&gt;   &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;   &lt;title&gt;Kalkulator Sederhana&lt;/title&gt;   &lt;style&gt;     body { font-family: Arial, sans-serif; margin: 24px; }     .kotak { max-width: 420px; background: #fff; border: 1px solid #ddd; border-radius: 12px; padding: 20px; }     label { display: block; margin-top: 12px; }     input, select { width: 100%; padding: 10px; margin-top: 4px; box-sizing: border-box; }     button { margin-top: 16px; padding: 10px 18px; border: none; border-radius: 8px; background: #146c43; color: white; cursor: pointer; }     #hasil { font-size: 20px; font-weight: bold; }   &lt;/style&gt; &lt;/head&gt; &lt;body&gt;   &lt;div class=&quot;kotak&quot;&gt;     &lt;h1&gt;Kalkulator Sederhana&lt;/h1&gt;     &lt;form id=&quot;form-hitung&quot;&gt;       &lt;label for=&quot;angka1&quot;&gt;Angka pertama&lt;/label&gt;       &lt;input id=&quot;angka1&quot; type=&quot;number&quot; step=&quot;any&quot; required&gt;       &lt;label for=&quot;operasi&quot;&gt;Operasi&lt;/label&gt;       &lt;select id=&quot;operasi&quot;&gt;         &lt;option value=&quot;tambah&quot;&gt;Tambah (+)&lt;/option&gt;         &lt;option value=&quot;kurang&quot;&gt;Kurang (-)&lt;/option&gt;         &lt;option value=&quot;kali&quot;&gt;Kali (x)&lt;/option&gt;         &lt;option value=&quot;bagi&quot;&gt;Bagi (/)&lt;/option&gt;       &lt;/select&gt;       &lt;label for=&quot;angka2&quot;&gt;Angka kedua&lt;/label&gt;       &lt;input id=&quot;angka2&quot; type=&quot;number&quot; step=&quot;any&quot; required&gt;       &lt;button type=&quot;submit&quot;&gt;Hitung&lt;/button&gt;     &lt;/form&gt;     &lt;p id=&quot;hasil&quot;&gt;&lt;/p&gt;   &lt;/div&gt;   &lt;script&gt;     const form = document.querySelector(&quot;#form-hitung&quot;);     const hasil = document.querySelector(&quot;#hasil&quot;);     form.addEventListener(&quot;submit&quot;, function (event) {       event.preventDefault();       const a = Number(document.querySelector(&quot;#angka1&quot;).value);       const b = Number(document.querySelector(&quot;#angka2&quot;).value);       const operasi = document.querySelector(&quot;#operasi&quot;).value;       if (Number.isNaN(a) || Number.isNaN(b)) {         hasil.textContent = &quot;Kedua angka harus diisi dengan benar.&quot;;         return;       }       let nilai;       if (operasi === &quot;tambah&quot;) nilai = a + b;       else if (operasi === &quot;kurang&quot;) nilai = a - b;       else if (operasi === &quot;kali&quot;) nilai = a * b;       else {         if (b === 0) {           hasil.textContent = &quot;Tidak bisa membagi dengan nol.&quot;;           return;         }         nilai = a / b;       }       hasil.textContent = `Hasil: ${nilai}`;     });   &lt;/script&gt; &lt;/body&gt; &lt;/html&gt; ```</p>
+<h2>Debugging, Error Umum, dan Deploy ke GitHub Pages</h2>
+<p>Debugging adalah proses mencari dan memperbaiki kesalahan. Programmer berpengalaman pun menghabiskan banyak waktu untuk ini. Bedanya, mereka punya cara yang sistematis dan tidak panik melihat pesan error. Bab ini memberimu cara yang sama.</p>
+<p>Alat utama debugging di browser adalah alat pengembang atau DevTools, dibuka dengan F12 atau klik kanan lalu Inspect. Tab yang paling sering dipakai pemula adalah Console untuk pesan dan error, Elements untuk memeriksa HTML dan CSS yang terbentuk, dan Network untuk melihat permintaan fetch beserta status balasannya.</p>
+<p>Pesan error umumnya menyebut jenis error, penjelasan singkat, dan lokasi file serta nomor baris. Baca dari atas, fokus pada error pertama, karena error berikutnya sering hanya akibat beruntun dari error pertama. Klik nomor baris pada pesan untuk melompat ke kode yang bermasalah.</p>
+
+<h2>Langkah Berikutnya</h2>
+<p>Kalau ingin panduan lengkapnya — urutan bab penuh, tabel, checklist, dan contoh terisi — ebooknya tersedia sebagai file PDF yang bisa dibaca di HP: <a href="../produk/javascript-pemula.html">JavaScript untuk Pemula — Rp5.000</a>. Baca juga artikel pendampingnya, <a href="../artikel/panduan-javascript-pemula.html">Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar</a>, dan ebook terkait di <a href="../produk/python-pemula.html">katalog kami</a>.</p>
+<p class="disclaimer">Catatan: artikel ini edukasi umum dan tidak menjanjikan hasil tertentu. Untuk topik kesehatan, bukan pengganti nasihat dokter atau tenaga profesional.</p>
+</main>
+<footer class="situs"><div class="wrap">
+<ul>
+<li><a href="../produk/javascript-pemula.html">JavaScript untuk Pemula — Rp5.000</a></li>
+<li><a href="../artikel/panduan-javascript-pemula.html">Panduan JavaScript untuk Pemula untuk Pemula: Langkah Awal yang Benar</a></li>
+<li><a href="../index.html">Katalog Semua Ebook</a></li>
+</ul>
+<p class="disclaimer" style="color:#cfc6b2">© <span id="tahun">2026</span> Ebook Keluarga Hemat.</p>
+</div></footer>
+<script>
+document.querySelectorAll('.faq-item button').forEach(function(btn){btn.addEventListener('click',function(){var item=btn.parentElement,terbuka=item.classList.toggle('terbuka');btn.setAttribute('aria-expanded',terbuka);btn.querySelector('.tanda').textContent=terbuka?'−':'+';});});
+var t=document.getElementById('tahun'); if(t) t.textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
